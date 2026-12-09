@@ -1,6 +1,6 @@
 # Fundamentals of Computer Science (26CSE0107) — Practical Repository
 
-- **Name:** Naitik
+- **Name:** Naitik Chauhan
 - **Roll No:** 2610990191
 - **Semester / Batch:** 1st Semester, 2026
 - **Subject:** Fundamentals of Computer Science (26CSE0107)
